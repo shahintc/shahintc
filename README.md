@@ -17,5 +17,5 @@ I am a **Junior Computer Engineering student at Bilkent University** with a pass
 * **Teaching Assistant @ STAR Colleges:** Mentored students in programming and algorithmic thinking.
 
 ### 📫 How to reach me
-* **LinkedIn:** [linkedin.com/in/shahin-ibrahimli](https://linkedin.com/in/shahin-ibrahimli)
+* **LinkedIn:** [linkedin.com/in/shahin-ibrahimli](https://www.linkedin.com/in/shahin-ibrahimli-a34114324/)
 * **Email:** shahin.ibrahimli@ug.bilkent.edu.tr
